@@ -1,18 +1,23 @@
-Keep a log of the steps you take here and what works/what doesn't work - thanks!
+### MacOS X
 
-Please try the following package:
+Download link: http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue%202021.10.0.dmg
 
-https://www.dropbox.com/s/1bae3zu3wpgzojm/glueviz_stapled.zip?dl=1
+### Windows
 
-If this doesn't work, go to **Settings**, then **Security** and **General**, and make sure that **Allow apps from** is set to **App Store and Identified Developers**. Try the above package again.
+Download link: http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue%202021.10.0.exe
 
-If this doesn't work, try the following:
+### Linux
 
-https://www.dropbox.com/s/1bae3zu3wpgzojm/glueviz.zip?dl=1
+Download link: http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue-2021.10.0
 
-And finally, if this still doesn't work, try the following:
+Once the file has download it, fix the permissions:
 
-https://www.dropbox.com/s/1bae3zu3wpgzojm/glueviz_unsigned.zip?dl=1
+```
+chmod +x glue-2021-10.0
+```
 
-If this doesn't work, go back to the **Security** settings and click on **Open** or **Open anyway**.
+and launch it with:
 
+```
+./glue-2021-10.0
+```
