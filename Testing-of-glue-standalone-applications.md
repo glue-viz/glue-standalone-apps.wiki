@@ -25,11 +25,21 @@ installing a new version, if you relaunch the same application it should now wor
 
 [Download EXE](http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue%202021.10.0.exe)
 
+Once the file has downloaded, open the **glue 2021.10.0.exe** application. You will likely then see a dialog such as:
+
+<img src="https://www.dropbox.com/s/75wy40ivpjny2mp/warning1_windows.png?raw=1" width=500>
+
+Click on **More info** and you will then see:
+
+<img src="https://www.dropbox.com/s/g0xidqnfjrknbrb/warning2_windows.png?raw=1" width=500>
+
+Click on **Run anyway** and glue should now open.
+
 ### Linux
 
 [Download binary](http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue-2021.10.0)
 
-Once the file has download it, fix the permissions:
+Once the file has downloaded, fix the permissions:
 
 ```
 chmod +x glue-2021-10.0
