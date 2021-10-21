@@ -35,7 +35,7 @@ Click on **More info** and you will then see:
 
 Click on **Run anyway** and glue should now open.
 
-### Linux
+### Linux (only known to work on Ubuntu)
 
 [Download binary](http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue-2021.10.0)
 
