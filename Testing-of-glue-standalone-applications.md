@@ -1,8 +1,8 @@
 ### MacOS X
 
-[Download DMG](http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue%202021.10.0.dmg)
+[Download DMG](http://glueviz.s3.amazonaws.com/installers/2021.10.1/glue%202021.10.1.dmg)
 
-Open the DMG file and copy the **glue 2021.10.0** application to your **Applications** folder
+Open the DMG file and copy the **glue 2021.10.1** application to your **Applications** folder
 (or any other location you want to use).
 
 Open the copied application - after a short wait, you will likely see a dialog that looks like:
@@ -23,9 +23,9 @@ installing a new version, if you relaunch the same application it should now wor
 
 ### Windows
 
-[Download EXE](http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue%202021.10.0.exe)
+[Download EXE](http://glueviz.s3.amazonaws.com/installers/2021.10.1/glue%202021.10.1.exe)
 
-Once the file has downloaded, open the **glue 2021.10.0.exe** application. You will likely then see a dialog such as:
+Once the file has downloaded, open the **glue 2021.10.1.exe** application. You will likely then see a dialog such as:
 
 <img src="https://www.dropbox.com/s/75wy40ivpjny2mp/warning1_windows.png?raw=1" width=500>
 
@@ -37,16 +37,16 @@ Click on **Run anyway** and glue should now open.
 
 ### Linux (only known to work on Ubuntu)
 
-[Download binary](http://glueviz.s3.amazonaws.com/installers/2021.10.0/glue-2021.10.0)
+[Download binary](http://glueviz.s3.amazonaws.com/installers/2021.10.1/glue-2021.10.1)
 
 Once the file has downloaded, fix the permissions:
 
 ```
-chmod +x glue-2021-10.0
+chmod +x glue-2021-10.1
 ```
 
 and launch it with:
 
 ```
-./glue-2021-10.0
+./glue-2021-10.1
 ```
